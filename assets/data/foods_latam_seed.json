@@ -1,0 +1,83 @@
+[
+  {
+    "id": "food:taco_al_pastor",
+    "name": "Taco al pastor",
+    "nutrition": {
+      "calories": 180,
+      "protein": 12,
+      "carbs": 18,
+      "fats": 7,
+      "fiber": 2,
+      "sugar": 2,
+      "sodium": 420
+    },
+    "defaultPortion": {
+      "unit": "pieza",
+      "quantity": 1,
+      "grams": 90,
+      "visualReference": "taco_estandar"
+    },
+    "tags": ["latam", "mexico", "street_food"],
+    "synonyms": {
+      "es": "tacos al pastor",
+      "en": "al pastor taco"
+    },
+    "brand": null,
+    "origin": "CDMX",
+    "isLatamSpecific": true
+  },
+  {
+    "id": "food:agua_de_horchata",
+    "name": "Agua de horchata",
+    "nutrition": {
+      "calories": 120,
+      "protein": 1.5,
+      "carbs": 26,
+      "fats": 1.2,
+      "fiber": 0.6,
+      "sugar": 18,
+      "sodium": 36
+    },
+    "defaultPortion": {
+      "unit": "vaso",
+      "quantity": 1,
+      "grams": 240,
+      "visualReference": "vaso_americano"
+    },
+    "tags": ["latam", "mexico", "bebida"],
+    "synonyms": {
+      "es": "horchata",
+      "en": "horchata drink"
+    },
+    "brand": null,
+    "origin": "Guadalajara",
+    "isLatamSpecific": true
+  },
+  {
+    "id": "food:pan_dulce_concha",
+    "name": "Concha",
+    "nutrition": {
+      "calories": 220,
+      "protein": 5,
+      "carbs": 36,
+      "fats": 7,
+      "fiber": 2,
+      "sugar": 14,
+      "sodium": 180
+    },
+    "defaultPortion": {
+      "unit": "pieza",
+      "quantity": 1,
+      "grams": 75,
+      "visualReference": "concha_mediana"
+    },
+    "tags": ["latam", "panaderia", "desayuno"],
+    "synonyms": {
+      "es": "pan dulce concha",
+      "en": "mexican sweet bread"
+    },
+    "brand": null,
+    "origin": "Nacional",
+    "isLatamSpecific": true
+  }
+]

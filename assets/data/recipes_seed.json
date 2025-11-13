@@ -1,0 +1,23 @@
+[
+  {
+    "id": "recipe:chilaquiles_verdes_ligeros",
+    "name": "Chilaquiles verdes ligeros",
+    "servings": 2,
+    "ingredients": [
+      {"foodId": "food:tortilla_maiz", "quantity": 4, "unit": "pieza"},
+      {"foodId": "food:pollo_pechuga_asada", "quantity": 180, "unit": "gramos"},
+      {"foodId": "food:salsa_verde_casera", "quantity": 200, "unit": "gramos"}
+    ],
+    "instructions": [
+      "Hornear las tortillas para reducir la fritura.",
+      "Licuar la salsa verde y calentarla ligeramente.",
+      "Servir con pollo deshebrado y toppings ligeros."
+    ],
+    "macrosPorServing": {
+      "calories": 430,
+      "protein": 28,
+      "carbs": 45,
+      "fats": 14
+    }
+  }
+]
